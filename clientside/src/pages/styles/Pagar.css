@@ -1,0 +1,352 @@
+
+.checkout {
+    min-height: calc(100vh - 88px);
+    padding: 65px 7%;
+    box-sizing: border-box;
+    background:
+        radial-gradient(ellipse at 10% 0%, rgba(22, 163, 74, 0.07), transparent 35%),
+        #080808;
+    color: #fff;
+}
+
+/* CABEÇALHO */
+
+.checkout-header {
+    max-width: 1150px;
+    margin: 0 auto 40px;
+}
+
+.checkout-header::before {
+    content: "ARARA BRASIL  /  SUA COMPRA";
+    display: block;
+    color: #16A34A;
+    font-size: 11px;
+    font-weight: 700;
+    letter-spacing: 3px;
+    margin-bottom: 15px;
+}
+
+.checkout-header h1 {
+    color: #fff;
+    font-family: Georgia, serif;
+    font-size: clamp(32px, 4vw, 48px);
+    font-weight: 500;
+    margin: 0 0 12px;
+}
+
+.checkout-header p {
+    color: #aaa;
+    font-size: 15px;
+    line-height: 1.6;
+}
+
+/* LAYOUT */
+
+.checkout-layout {
+    max-width: 1150px;
+    margin: auto;
+    display: grid;
+    grid-template-columns: 1.55fr 0.85fr;
+    gap: 30px;
+    align-items: start;
+}
+
+.checkout-form-section,
+.checkout-summary,
+.pix-result {
+    background: #111;
+    border: 1px solid #292929;
+    border-radius: 4px;
+    padding: 35px;
+}
+
+.checkout-form-section h2,
+.checkout-summary h2 {
+    color: #fff;
+    font-family: Georgia, serif;
+    font-size: 25px;
+    font-weight: 500;
+    margin: 0 0 28px;
+}
+
+.checkout-form-section h2::after,
+.checkout-summary h2::after {
+    content: "";
+    display: block;
+    width: 38px;
+    height: 3px;
+    background: #16A34A;
+    margin-top: 13px;
+}
+
+/* FORMULÁRIO */
+
+.checkout-fields {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 22px 18px;
+}
+
+.checkout-fields label {
+    display: flex;
+    flex-direction: column;
+    gap: 9px;
+    color: #ddd;
+    font-size: 13px;
+    font-weight: 600;
+}
+
+.checkout-fields .field-wide {
+    grid-column: span 2;
+}
+
+.checkout-fields input {
+    width: 100%;
+    min-height: 46px;
+    box-sizing: border-box;
+    padding: 12px 14px;
+    background: #191919;
+    color: #fff;
+    border: 1px solid #333;
+    border-radius: 3px;
+    outline: none;
+    font-family: inherit;
+    font-size: 14px;
+    transition: border-color 0.2s, background 0.2s;
+}
+
+.checkout-fields input::placeholder {
+    color: #777;
+}
+
+.checkout-fields input:focus {
+    border-color: #16A34A;
+    background: #1d1d1d;
+}
+
+/* BOTÃO PRINCIPAL */
+
+.checkout-submit,
+.pix-code button {
+    width: 100%;
+    min-height: 52px;
+    padding: 14px 20px;
+    margin-top: 30px;
+    background: #fff;
+    color: #080808;
+    border: none;
+    border-radius: 3px;
+    font-size: 13px;
+    font-weight: 800;
+    letter-spacing: 1px;
+    text-transform: uppercase;
+    cursor: pointer;
+    transition: 0.2s;
+}
+
+.checkout-submit:hover,
+.pix-code button:hover {
+    background: #FACC15;
+}
+
+.checkout-submit:disabled {
+    opacity: 0.45;
+    cursor: not-allowed;
+}
+
+/* RESUMO DO PEDIDO */
+
+.checkout-summary {
+    position: sticky;
+    top: 25px;
+}
+
+.checkout-summary img {
+    width: 100%;
+    height: 240px;
+    object-fit: contain;
+    background: #191919;
+    border: 1px solid #292929;
+    margin-bottom: 22px;
+}
+
+.checkout-summary h3 {
+    color: #fff;
+    font-family: Georgia, serif;
+    font-size: 24px;
+    font-weight: 500;
+    margin: 0 0 10px;
+}
+
+.checkout-summary p {
+    color: #999;
+    font-size: 13px;
+    line-height: 1.6;
+    margin-top: 9px;
+}
+
+.summary-total {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    border-top: 1px solid #333;
+    margin-top: 28px;
+    padding-top: 22px;
+}
+
+.summary-total span {
+    color: #aaa;
+    font-size: 14px;
+}
+
+.summary-total strong {
+    color: #fff;
+    font-size: 23px;
+    font-family: Georgia, serif;
+}
+
+.checkout-summary .summary-payment {
+    margin-top: 20px;
+    color: #aaa;
+}
+
+.summary-payment strong {
+    color: #16A34A;
+}
+
+/* MENSAGENS */
+
+.checkout-error {
+    color: #ef4444;
+    font-size: 13px;
+    margin-top: 15px;
+}
+
+.checkout-warning {
+    color: #FACC15;
+    font-size: 13px;
+    line-height: 1.6;
+    margin-top: 22px;
+}
+
+/* RESULTADO PIX */
+
+.pix-result {
+    max-width: 650px;
+    margin: 30px auto;
+    text-align: center;
+    padding: 45px;
+}
+
+.pix-result h1 {
+    color: #fff;
+    font-family: Georgia, serif;
+    font-size: 36px;
+    font-weight: 500;
+    margin-bottom: 15px;
+}
+
+.pix-result > p {
+    color: #aaa;
+    line-height: 1.6;
+}
+
+.pix-result h2 {
+    color: #16A34A;
+    font-family: Georgia, serif;
+    font-weight: 500;
+    margin: 30px 0 15px;
+}
+
+.pix-result .pix-code {
+    margin-top: 25px;
+}
+
+.pix-code textarea {
+    width: 100%;
+    min-height: 115px;
+    box-sizing: border-box;
+    padding: 15px;
+    resize: vertical;
+    background: #191919;
+    color: #fff;
+    border: 1px solid #383838;
+    border-radius: 3px;
+    font-size: 13px;
+    line-height: 1.6;
+}
+
+.pix-code button {
+    margin-top: 15px;
+}
+
+.checkout-secondary {
+    padding: 13px 22px;
+    margin-top: 22px;
+    background: transparent;
+    color: #fff;
+    border: 1px solid #444;
+    border-radius: 3px;
+    font-size: 13px;
+    font-weight: 700;
+    cursor: pointer;
+    transition: 0.2s;
+}
+
+.checkout-secondary:hover {
+    border-color: #FACC15;
+    color: #FACC15;
+}
+
+/* RESPONSIVIDADE */
+
+@media (max-width: 900px) {
+    .checkout {
+        padding: 45px 5%;
+    }
+
+    .checkout-layout {
+        grid-template-columns: 1fr;
+    }
+
+    .checkout-summary {
+        position: static;
+    }
+
+    .checkout-summary img {
+        max-height: 300px;
+    }
+}
+
+@media (max-width: 550px) {
+    .checkout {
+        padding: 35px 5%;
+    }
+
+    .checkout-form-section,
+    .checkout-summary,
+    .pix-result {
+        padding: 22px;
+    }
+
+    .checkout-fields {
+        grid-template-columns: 1fr;
+    }
+
+    .checkout-fields .field-wide {
+        grid-column: span 1;
+    }
+
+    .checkout-header h1 {
+        font-size: 34px;
+    }
+
+    .checkout-form-section h2,
+    .checkout-summary h2 {
+        font-size: 22px;
+    }
+
+    .pix-result h1 {
+        font-size: 29px;
+    }
+}

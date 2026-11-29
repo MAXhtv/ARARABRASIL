@@ -1,0 +1,113 @@
+
+.navbar {
+    width: 100%;
+    min-height: 88px;
+    padding: 12px 6%;
+    box-sizing: border-box;
+
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 30px;
+
+    background: #080808;
+    border-bottom: 1px solid #292929;
+
+    position: relative;
+    z-index: 100;
+}
+
+.navbar-brand {
+    display: flex;
+    align-items: center;
+    gap: 12px;
+    text-decoration: none;
+}
+
+.arara-symbol {
+    width: 55px;
+    height: 55px;
+    flex-shrink: 0;
+}
+
+.brand-name {
+    display: flex;
+    flex-direction: column;
+    color: #FFFFFF;
+    font-size: 20px;
+    font-weight: 800;
+    letter-spacing: 2px;
+    line-height: 1.05;
+}
+
+.brand-name strong {
+    font-size: 17px;
+    letter-spacing: 4px;
+}
+
+.nav-links {
+    display: flex;
+    align-items: center;
+    gap: 35px;
+}
+
+.nav-links a {
+    color: #E5E5E5;
+    text-decoration: none;
+    font-size: 14px;
+    font-weight: 500;
+    transition: color 0.2s;
+}
+
+.nav-links a:hover,
+.nav-links .nav-active {
+    color: #FACC15;
+}
+
+.nav-links .nav-login {
+    color: #080808;
+    background: #FFFFFF;
+    padding: 11px 20px;
+    border-radius: 30px;
+    font-weight: 700;
+}
+
+.nav-links .nav-login:hover {
+    background: #E5E5E5;
+    color: #080808;
+}
+
+@media (max-width: 650px) {
+    .navbar {
+        padding: 14px 5%;
+        flex-wrap: wrap;
+        gap: 15px;
+    }
+
+    .arara-symbol {
+        width: 43px;
+        height: 43px;
+    }
+
+    .brand-name {
+        font-size: 16px;
+    }
+
+    .brand-name strong {
+        font-size: 14px;
+    }
+
+    .nav-links {
+        width: 100%;
+        justify-content: space-between;
+        gap: 10px;
+    }
+
+    .nav-links a {
+        font-size: 12px;
+    }
+
+    .nav-links .nav-login {
+        padding: 9px 12px;
+    }
+}
