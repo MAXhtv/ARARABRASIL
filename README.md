@@ -30,6 +30,8 @@ A aplicação utiliza a arquitetura cliente-servidor, sendo dividida em duas par
 
 Além disso, há o banco de dados MySQL, que se comunica exclusivamente com o Back-End e é responsável por armazenar as informações relacionadas aos usuários, produtos, pedidos e pagamentos.
 
+![Estrutura de pastas do projeto](images/Screenshot%202026-11-29%20005120.png)
+
 # FUNCIONALIDADES
 
 **Gerenciamento de usuários:**
@@ -187,5 +189,9 @@ A inteligência artificial foi utilizada como ferramenta de apoio durante o dese
 A ferramenta utilizada foi a versão mais recente do ChatGPT, atuando como mecanismo de pesquisa, assistente de desenvolvimento e apoio na realização de testes.
 
 Enquanto o ChatGPT auxiliava na construção de determinadas partes do código, seja como base para implementação ou por meio de arquivos separados, eu me concentrava no desenvolvimento de outras funcionalidades.
+
+Abaixo, um exemplo de trecho do código desenvolvido durante a implementação do sistema.
+
+![Trecho de código do projeto](images/Screenshot%202026-11-29%20005238.png)
 
 Todo o código foi revisado e validado por mim. Durante o processo, priorizei solicitações em blocos de código, em vez de solicitar arquivos completos de uma só vez. Também desenvolvi códigos-base que foram posteriormente aprimorados por mim, com o objetivo de agilizar o processo de desenvolvimento.
