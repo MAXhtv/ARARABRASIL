@@ -4,6 +4,8 @@ Um e-commerce de discos de vinil e CDs nacionais.
 
 Este projeto tem o intuito de simular uma loja virtual que atua no ramo musical brasileiro, disponibilizando CDs e discos de vinil antigos, preservando a cultura nacional. Integra funcionalidades de gerenciamento de produtos, autenticação de usuários, processamento de pedidos e pagamentos via PIX.
 
+![Página inicial da ARARA BRASIL](images/Screenshot%202026-11-29%20004948.png)
+
 # TECNOLOGIAS
 
 Neste projeto, foram utilizadas as seguintes tecnologias:
