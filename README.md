@@ -182,6 +182,8 @@ npm install
 npm start
 ```
 
+para acessar o painel admin, acesse /admin e coloque usuario:admin e senha:adminadmin
+
 # SOBRE O USO DE INTELIGÊNCIA ARTIFICIAL
 
 A inteligência artificial foi utilizada como ferramenta de apoio durante o desenvolvimento, principalmente no arquivo `orders.js`, que corresponde à funcionalidade mais complexa e com maior quantidade de linhas de código, além de auxiliar na produção do design da aplicação.
